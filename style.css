@@ -1,0 +1,22 @@
+body {
+  background-color: #d4f4dd; /* خلفية أخضر فاتح هادية */
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  max-width: 400px;
+  margin: 0 auto; /* توسيط القائمة */
+}
+
+li {
+  background-color: #ecf0f1;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  font-size: 18px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  color: #2c3e50; /* لون النص واضح على الخلفية */
+}
